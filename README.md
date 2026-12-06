@@ -1,4 +1,4 @@
-# 🚀 DevOps Task Manager API with CI/CD Pipeline 
+# 🚀 DevOps Task Manager API with CI/CD Pipeline
 
 ![CI Pipeline](https://github.com/Chandrashekhar-cloud/cicd-flask-app/actions/workflows/ci.yml/badge.svg)
 ![Coverage](https://img.shields.io/badge/coverage-92.65%25-brightgreen)
