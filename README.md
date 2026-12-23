@@ -87,9 +87,6 @@ pytest --cov=. --cov-report=term-missing
 - Kubernetes deployment
 
 ## Author
----
-
-## Author
 
 **Chandrashekhar H S**  
 Cloud · DevOps · SRE
